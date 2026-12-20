@@ -402,125 +402,45 @@ button:focus-visible {
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
 }
 
-/* ---------- ARCHIVE CAROUSEL ---------- */
+/* ---------- ARCHIVE CAROUSEL (CSS only: flexbox + scroll snap) ---------- */
 .archive-preview-header {
     text-align: center;
     margin-bottom: 30px;
 }
 
 .carousel {
-    max-width: 1400px;
+    max-width: var(--max-width);
     margin: 20px auto 0;
-    display: grid;
-    grid-template-columns: 90px minmax(0, 1fr) 90px;
-    align-items: center;
 }
 
-/* Fallback (no JavaScript): a simple scrollable row of covers */
 .carousel-stage {
     display: flex;
-    gap: 20px;
+    gap: 28px;
     overflow-x: auto;
-    padding: 10px;
+    scroll-snap-type: x mandatory;
+    padding: 20px 10px 30px;
+    scrollbar-color: var(--red-dark) var(--sand);
 }
 
 .carousel-card {
-    flex: 0 0 220px;
+    flex: 0 0 200px;
+    scroll-snap-align: center;
+    transition: transform 0.35s ease, filter 0.35s ease;
 }
 
 .carousel-card img {
     width: 100%;
-    height: 100%;
+    aspect-ratio: 2 / 3;
     object-fit: cover;
     border-radius: 20px;
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.20);
     background: #d9d9d9;
 }
 
-.carousel-btn {
-    display: none;
-}
-
-/* Enhanced 3D-style carousel once script.js has run */
-.carousel.is-ready .carousel-stage {
-    display: block;
-    position: relative;
-    width: 900px;
-    max-width: 100%;
-    height: 560px;
-    margin: 0 auto;
-    overflow: visible;
-    padding: 0;
-}
-
-.carousel.is-ready .carousel-card {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 250px;
-    height: 380px;
-    transform: translate(-50%, -50%) scale(0.7);
-    opacity: 0;
-    z-index: 0;
-    pointer-events: none;
-    transition: transform 0.45s ease, opacity 0.45s ease, filter 0.45s ease;
-}
-
-.carousel.is-ready .carousel-card.active {
-    transform: translate(-50%, -50%) scale(1);
-    opacity: 1;
-    z-index: 5;
-    pointer-events: auto;
-}
-
-.carousel.is-ready .carousel-card.active:hover {
-    filter: brightness(1.06);
-}
-
-.carousel.is-ready .carousel-card.prev,
-.carousel.is-ready .carousel-card.next {
-    opacity: 0.82;
-    z-index: 4;
-    filter: brightness(0.88);
-}
-
-.carousel.is-ready .carousel-card.prev     { transform: translate(-125%, -50%) scale(0.8); }
-.carousel.is-ready .carousel-card.next     { transform: translate(25%, -50%) scale(0.8); }
-
-.carousel.is-ready .carousel-card.far-prev,
-.carousel.is-ready .carousel-card.far-next {
-    opacity: 0.35;
-    z-index: 2;
-    filter: brightness(0.7);
-}
-
-.carousel.is-ready .carousel-card.far-prev { transform: translate(-175%, -50%) scale(0.58); }
-.carousel.is-ready .carousel-card.far-next { transform: translate(75%, -50%) scale(0.58); }
-
-.carousel.is-ready .carousel-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    justify-self: center;
-    width: 72px;
-    height: 72px;
-    border: none;
-    border-radius: 18px;
-    background: rgba(91, 0, 0, 0.8);
-    color: #fff;
-    font-size: 2.5rem;
-    line-height: 1;
-    cursor: pointer;
-    z-index: 10;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.carousel-btn:hover {
-    background: rgba(60, 0, 0, 0.95);
-}
-
-.carousel-btn:active {
-    transform: scale(0.94);
+.carousel-card:hover,
+.carousel-card:focus-visible {
+    transform: translateY(-10px) scale(1.04);
+    filter: brightness(1.05);
 }
 
 /* ---------- FOOTER (CSS grid) ---------- */
@@ -586,9 +506,6 @@ button:focus-visible {
 
 /* ---------- TABLET: 601px – 1024px (two-column layouts) ---------- */
 @media (max-width: 1024px) {
-    .carousel {
-        grid-template-columns: 64px minmax(0, 1fr) 64px;
-    }
 
     :root {
         --section-pad: 60px 32px;
@@ -644,27 +561,6 @@ button:focus-visible {
         font-size: 2.2rem;
     }
 
-    .carousel.is-ready .carousel-stage {
-        width: 700px;
-        height: 470px;
-    }
-
-    .carousel.is-ready .carousel-card {
-        width: 210px;
-        height: 320px;
-    }
-
-    .carousel.is-ready .carousel-card.prev     { transform: translate(-115%, -50%) scale(0.76); }
-    .carousel.is-ready .carousel-card.next     { transform: translate(15%, -50%) scale(0.76); }
-    .carousel.is-ready .carousel-card.far-prev { transform: translate(-155%, -50%) scale(0.52); }
-    .carousel.is-ready .carousel-card.far-next { transform: translate(55%, -50%) scale(0.52); }
-
-    .carousel.is-ready .carousel-btn {
-        width: 60px;
-        height: 60px;
-        font-size: 2rem;
-    }
-
     .site-footer {
         padding: 40px 32px 20px;
     }
@@ -680,6 +576,10 @@ button:focus-visible {
 
 /* ---------- MOBILE: up to 600px (single column) ---------- */
 @media (max-width: 600px) {
+    .carousel-card {
+        flex-basis: 70%;
+    }
+
     :root {
         --section-pad: 48px 20px;
     }
@@ -767,35 +667,6 @@ button:focus-visible {
 
     .join-home-mascot img {
         width: 200px;
-    }
-
-    .carousel {
-        grid-template-columns: 44px minmax(0, 1fr) 44px;
-        gap: 6px;
-    }
-
-    .carousel.is-ready .carousel-stage {
-        height: 320px;
-    }
-
-    .carousel.is-ready .carousel-card {
-        width: 160px;
-        height: 240px;
-    }
-
-    .carousel.is-ready .carousel-card.far-prev,
-    .carousel.is-ready .carousel-card.far-next {
-        opacity: 0;
-    }
-
-    .carousel.is-ready .carousel-card.prev { transform: translate(-95%, -50%) scale(0.7); }
-    .carousel.is-ready .carousel-card.next { transform: translate(-5%, -50%) scale(0.7); }
-
-    .carousel.is-ready .carousel-btn {
-        width: 44px;
-        height: 44px;
-        font-size: 1.5rem;
-        border-radius: 12px;
     }
 
     .site-footer {
