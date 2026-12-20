@@ -3,186 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ohlone Publications</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="The Ohlone Renegade Report — a student-run campus publication sharing student voices, campus stories and creative media from the Ohlone College community.">
+    <title>The Ohlone Renegade Report | Ohlone Publications</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap" rel="stylesheet">
+
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="container">
-    <nav class="navbar">
-        <a href="index.html">
-            <img src="images/Adobe%20Express%20-%20file.png" class="nav-logo" alt="Logo">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ============ HEADER + NAVIGATION ============ -->
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="nav-brand">
+            <img src="images/logo.png" class="nav-logo" alt="Ohlone Publications logo">
         </a>
 
         <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="submissions.html">Submissions</a></li>
             <li><a href="polling.html">Polling</a></li>
             <li><a href="archive.html">Archive</a></li>
         </ul>
     </nav>
+</header>
 
-    <main class="homepage">
+<!-- ============ MAIN CONTENT ============ -->
+<main id="main-content" class="homepage">
 
-        <section class="hero-section">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <p class="hero-kicker">Student-run campus publication</p>
-                    <h1>The Ohlone Renegade Report</h1>
-                    <p class="hero-description">
-                        Highlighting student voices, campus stories, creative work,
-                        and campus culture from the Ohlone community.
-                    </p>
+    <!-- HERO -->
+    <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-kicker">Student-run campus publication</p>
+                <h1 id="hero-title">The Ohlone Renegade Report</h1>
+                <p class="hero-description">
+                    Highlighting student voices, campus stories, creative work,
+                    and campus culture from the Ohlone community.
+                </p>
 
-                    <div class="hero-buttons">
-                        <a href="article.html?issue=volume-2-edition-3" class="primary-button">Read Latest Edition</a>
-                        <a href="archive.html" class="secondary-button">Explore Archive</a>
-                    </div>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="hero-image-frame">
-                        <img src="images/banner.png" alt="The Ohlone Renegade Report banner">
-                    </div>
+                <div class="hero-buttons">
+                    <a href="article.html?issue=volume-2-edition-3" class="primary-button">Read Latest Edition</a>
+                    <a href="archive.html" class="secondary-button">Explore Archive</a>
                 </div>
             </div>
-        </section>
 
-        <section class="mission-band">
-            <div class="mission-grid">
-                <div class="mission-card">
-                    <h3>Student Voices</h3>
-                    <p>
-                        Giving students a platform to share ideas, perspectives,
-                        and stories that matter to the campus community.
-                    </p>
+            <figure class="hero-visual">
+                <div class="hero-image-frame">
+                    <img src="images/banner.png" alt="The Ohlone Renegade Report banner with the publication's name in red and cream">
                 </div>
+            </figure>
+        </div>
+    </section>
 
-                <div class="mission-card">
-                    <h3>Campus Stories</h3>
-                    <p>
-                        Covering events, student life, announcements, and moments
-                        that shape the Ohlone experience.
-                    </p>
-                </div>
+    <!-- MISSION -->
+    <section class="mission-band" aria-label="What we cover">
+        <div class="mission-grid">
+            <article class="mission-card">
+                <h2>Student Voices</h2>
+                <p>
+                    Giving students a platform to share ideas, perspectives,
+                    and stories that matter to the campus community.
+                </p>
+            </article>
 
-                <div class="mission-card">
-                    <h3>Creative Media</h3>
-                    <p>
-                        Blending writing, design, photography, and digital media
-                        into a collaborative student publication.
-                    </p>
+            <article class="mission-card">
+                <h2>Campus Stories</h2>
+                <p>
+                    Covering events, student life, announcements, and moments
+                    that shape the Ohlone experience.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <h2>Creative Media</h2>
+                <p>
+                    Blending writing, design, photography, and digital media
+                    into a collaborative student publication.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- LATEST EDITION -->
+    <section class="latest-section" aria-labelledby="latest-title">
+        <div class="latest-layout">
+            <figure class="latest-cover">
+                <img src="images/Vol2Ed3Cover.png" alt="Cover of The Ohlone Renegade Report, Volume 2 Edition 3">
+            </figure>
+
+            <div class="latest-text">
+                <p class="section-kicker">Latest Edition</p>
+                <h2 id="latest-title">Volume 2 Edition 3</h2>
+                <p>
+                    Catch up on the newest release of <em>The Ohlone Renegade Report</em>.
+                    This edition features campus news, student perspectives, timely
+                    updates, and stories that matter to the Ohlone community.
+                </p>
+                <a class="primary-button" href="article.html?issue=volume-2-edition-3">Read Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN -->
+    <section class="join-home-section" aria-labelledby="join-title">
+        <div class="join-home-layout">
+            <figure class="join-home-mascot">
+                <img src="images/pubsMascot.png" alt="Ohlone Publications mascot">
+            </figure>
+
+            <div class="join-home-text">
+                <p class="section-kicker">Get Involved</p>
+                <h2 id="join-title">Join the Branch</h2>
+                <p>
+                    We are always looking for writers, designers, photographers,
+                    developers, and students who want to help shape the publication.
+                </p>
+
+                <div class="join-home-cards">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdZsUKvfa1E9atsUUQWqRFg_zy_l1WVoS4V7YNc0NjYFYyljw/viewform" class="mini-card" target="_blank" rel="noopener noreferrer">Apply</a>
+                    <a href="about.html" class="mini-card">About Us</a>
+                    <a href="https://www.instagram.com/asoc.publications" class="mini-card" target="_blank" rel="noopener noreferrer">Instagram</a>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="latest-section">
-            <div class="latest-layout">
-                <div class="latest-cover">
+    <!-- ARCHIVE CAROUSEL -->
+    <section class="archive-preview-section" aria-labelledby="archive-title">
+        <div class="archive-preview-header">
+            <p class="section-kicker">Past Editions</p>
+            <h2 id="archive-title">Explore the Archive</h2>
+        </div>
+
+        <div class="carousel" aria-roledescription="carousel">
+            <button class="carousel-btn prev" type="button" aria-label="Previous edition">&#10094;</button>
+
+            <div class="carousel-stage" aria-live="polite">
+                <a class="carousel-card" href="article.html?issue=volume-1-edition-1">
+                    <img src="images/Vol1Ed1Cover.png" alt="Volume 1 Edition 1 cover">
+                </a>
+                <a class="carousel-card" href="article.html?issue=volume-1-edition-2">
+                    <img src="images/Vol1Ed2Cover.png" alt="Volume 1 Edition 2 cover">
+                </a>
+                <a class="carousel-card" href="article.html?issue=volume-2-edition-1">
+                    <img src="images/Vol2Ed1Cover.png" alt="Volume 2 Edition 1 cover">
+                </a>
+                <a class="carousel-card" href="article.html?issue=volume-2-edition-3">
                     <img src="images/Vol2Ed3Cover.png" alt="Volume 2 Edition 3 cover">
-                </div>
-
-                <div class="latest-text">
-                    <p class="section-kicker">Latest Edition</p>
-                    <h2>Volume 2 Edition 3</h2>
-                    <p>
-                        Catch up on the newest release of <em>The Ohlone Renegade Report</em>.
-                        This edition features campus news, student perspectives, timely
-                        updates, and stories that matter to the Ohlone community.
-                    </p>
-                    <a class="read-now-button" href="article.html?issue=volume-2-edition-3">
-                        Read Now
-                    </a>
-                </div>
+                </a>
+                <a class="carousel-card" href="article.html?issue=volume-2-edition-4">
+                    <img src="images/Vol2Ed4Cover.png" alt="Volume 2 Edition 4 cover">
+                </a>
             </div>
+
+            <button class="carousel-btn next" type="button" aria-label="Next edition">&#10095;</button>
+        </div>
+    </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+    <div class="footer-content">
+        <section>
+            <h2>Ohlone Publications</h2>
+            <p>Student-run media for the Ohlone community.</p>
         </section>
 
-        <section class="join-home-section">
-            <div class="join-home-layout">
-                <div class="join-home-mascot">
-                    <img src="images/pubsMascot.png" alt="Ohlone Publications mascot">
-                </div>
+        <nav aria-label="Footer quick links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="submissions.html">Submissions</a></li>
+                <li><a href="archive.html">Archive</a></li>
+            </ul>
+        </nav>
 
-                <div class="join-home-text">
-                    <p class="section-kicker">Get Involved</p>
-                    <h2>Join the Branch</h2>
-                    <p>
-                        We are always looking for writers, designers, photographers,
-                        developers, and students who want to help shape the publication.
-                    </p>
-
-                    <div class="join-home-cards">
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdZsUKvfa1E9atsUUQWqRFg_zy_l1WVoS4V7YNc0NjYFYyljw/viewform" class="mini-card">Apply</a>
-                        <a href="about.html" class="mini-card">About Us</a>
-                        <a href="https://www.instagram.com/asoc.publications" class="mini-card" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="archive-preview-section">
-            <div class="archive-preview-header">
-                <p class="section-kicker">Past Editions</p>
-                <h2>Explore the Archive</h2>
-            </div>
-
-            <div class="carousel">
-                <button class="nav prev" aria-label="Previous edition">&#10094;</button>
-
-                <div class="carousel-stage">
-                    <div class="carousel-card" data-issue="volume-1-edition-2">
-                        <img src="images/Vol1Ed2Cover.png" alt="Vol 1 Ed 2 cover" class="slide">
-                    </div>
-
-                    <div class="carousel-card" data-issue="volume-1-edition-1">
-                        <img src="images/Vol1Ed1Cover.png" alt="Vol 1 Ed 1 cover" class="slide">
-                    </div>
-
-                    <div class="carousel-card" data-issue="volume-2-edition-3">
-                        <img src="images/Vol2Ed3Cover.png" alt="Vol 2 Ed 3 cover" class="slide">
-                    </div>
-
-                    <div class="carousel-card" data-issue="volume-2-edition-1">
-                        <img src="images/Vol2Ed1Cover.png" alt="Vol 2 Ed 1 cover" class="slide">
-                    </div>
-
-                    <div class="carousel-card" data-issue="volume-2-edition-4">
-                        <img src="images/Vol2Ed4Cover.png" alt="Vol 2 Ed 4 cover" class="slide">
-                    </div>
-
-                </div>
-
-                <button class="nav next" aria-label="Next edition">&#10095;</button>
-            </div>
-        </section>
-
-        <footer class="site-footer">
-            <div class="footer-content">
-                <div>
-                    <h3>Ohlone Publications</h3>
-                    <p>Student-run media for the Ohlone community.</p>
-                </div>
-
-                <div>
-                    <h4>Quick Links</h4>
-                    <p><a href="about.html">About Us</a></p>
-                    <p><a href="submissions.html">Submissions</a></p>
-                    <p><a href="archive.html">Archive</a></p>
-                </div>
-
-                <div>
-                    <h4>Contact</h4>
-                    <p><a href="mailto:asocpnr@gmail.com">asocpnr@gmail.com</a></p>
-                    <p><a href="https://www.instagram.com/asoc.publications" target="_blank" rel="noopener noreferrer">Instagram</a></p>
-                </div>
-            </div>
-        </footer>
-
-    </main>
-</div>
+        <address>
+            <h3>Contact</h3>
+            <p><a href="mailto:asocpnr@gmail.com">asocpnr@gmail.com</a></p>
+            <p><a href="https://www.instagram.com/asoc.publications" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+        </address>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Ohlone Publications · Associated Students of Ohlone College</p>
+</footer>
 
 <script src="js/script.js"></script>
 </body>
